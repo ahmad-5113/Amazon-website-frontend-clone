@@ -1,0 +1,172 @@
+* {
+    margin:0;
+    font-family:Arial, Helvetica, sans-serif;
+    box-sizing:border-box;
+}
+
+
+.nav_bar {
+    height:60px;
+    background-color:#0f1111;
+    color:white;
+    display:flex;
+    align-items:center;
+    justify-content:space-evenly;
+}
+
+
+
+.nav_logo {
+    height:50px;
+    width:120px;
+
+}
+
+
+.logo {
+    background-image:url(assets/amazon_logo.png);
+    height:50px;
+    width:100%;
+    background-size: cover;
+    background-repeat:no-repeat;
+}
+
+
+.border {
+    border:3px solid transparent;
+}
+
+
+
+.border:hover {
+    border:3px solid white;
+}
+
+
+
+.address_icon {
+    display:flex;
+    align-items:center;
+    
+}
+
+.add-first {
+    margin-left:15px;
+    color:#cccccc;
+    font-size:0.85rem;
+
+}
+
+
+.add-sec {
+    margin-left:3px;
+    font-size:1rem;
+
+}
+
+.nav_search {
+    display:flex;
+    background-color:pink;
+    height:40px;
+    width:620px;
+    border-radius:4px ;
+    justify-content:space-evenly;
+}
+
+
+.nav_search:hover {
+    border:2px solid orange;
+}
+
+.search_select {
+    background-color:#f3f3f3;
+    width:50px;
+    text-align:center;
+    border-radius:4px 0 0 4px;
+    border:0;
+}
+
+.search_input {
+    width:100%;
+    font-size:0.9rem;
+    border:0;
+}
+
+
+.search_icon {
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    width:45px;
+    font-size:1.3rem;
+    background-color:#febd68;
+    border-radius:0 3px 3px 0;
+    color:#0f1111;
+}
+
+
+span {
+    font-size:0.7rem;
+}
+
+.nav_second {
+    font-size:0.9rem;
+    font-weight:700;
+}
+
+
+.nav_cart {
+    font-size:0.85rem;
+    font-weight:700;
+}
+
+.nav_cart i {
+    font-size:30px;
+}
+
+
+
+.panel {
+    height:40px;
+    background-color:#222f3d;
+    display:flex;
+    color:white;
+    align-items:center;
+    justify-content:flex-start;
+}
+
+
+.panel_all {
+    display:flex;
+    gap:5px;
+    margin-left:1.5%;
+}
+
+.panel_ops {
+    display:flex;
+    width:70%;
+    font-size:0.9rem;
+    margin-left:15px;
+
+}
+
+.panel_ops p {
+     margin-right:10px;
+
+}
+
+.panel_deals {
+    font-size:1rem;
+    font-weight:700;
+    
+    margin-left:auto;
+    padding-right:50px;
+}
+
+
+.hero_section {
+    background-image:url(assets/hero_image.jpg);
+    background-size:cover;
+    height:600px;
+}
+
