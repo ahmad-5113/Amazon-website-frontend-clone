@@ -158,7 +158,6 @@ span {
 .panel_deals {
     font-size:1rem;
     font-weight:700;
-    
     margin-left:auto;
     padding-right:50px;
 }
@@ -167,6 +166,76 @@ span {
 .hero_section {
     background-image:url(assets/hero_image.jpg);
     background-size:cover;
-    height:600px;
+    height:380px;
+    display:flex;
+    justify-content:center;
+    align-items:flex-end;
+   
 }
 
+
+.hero_message {
+    background-color:white;
+    color:black;
+    height:40px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:0.85rem;
+    width:80%;
+    margin-bottom:25px;
+}
+
+
+.hero_message a {
+    color:#007185;
+}
+
+.shop_section {
+    display:flex;
+    justify-content:space-evenly;
+    background-color:#e2e7e6;
+    flex-wrap:wrap;
+    
+}
+
+.box {
+    /* border:2px solid black; */
+    height:400px;
+    width:23%;
+    background-color:white;
+    padding:20px 0px 15px;
+    margin-top:15px;
+}
+
+.box_image {
+    height:300px;
+    background-size:cover;
+    background-repeat:no-repeat;
+    margin-top:1rem;
+    margin-bottom:1rem;
+}
+
+.box_content {
+    margin-left:1rem;
+    margin-right:1rem;
+}
+
+.box_content p {
+    color:#007185;
+}
+
+
+footer {
+    margin-top:1.2rem;
+}
+
+.foot_panel1 {
+    background-color:#37475a;
+    color:white;
+    height:50px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:0.85rem;
+}
